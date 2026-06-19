@@ -1,0 +1,49 @@
+/* TRUST TICKER 001 — Scrolling Trust Band */
+
+.trust-ticker-001 {
+  width: 100%;
+  overflow: hidden;
+
+  padding-block: 0.9rem;
+
+  background: var(--color-surface);
+  border-block: 1px solid rgba(255,255,255,0.08);
+}
+
+.trust-ticker-001__track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.trust-ticker-001__group {
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+
+  padding-inline: clamp(1rem, 3vw, 3rem);
+}
+
+.trust-ticker-001__group span {
+  white-space: nowrap;
+
+  color: var(--color-muted);
+
+  font-family: var(--font-heading);
+  font-size: clamp(0.85rem, 1.4vw, 1.1rem);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.trust-ticker-001__group span::after {
+  content: "•";
+  margin-left: clamp(2rem, 5vw, 5rem);
+  color: var(--color-secondary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trust-ticker-001__track {
+    transform: none !important;
+  }
+}

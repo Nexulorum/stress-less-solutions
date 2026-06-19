@@ -1,0 +1,85 @@
+/* HOW IT WORKS 001 — Simple Numbered Process */
+
+.how-it-works-001 {
+  padding-block: var(--section-padding-lg);
+  background: var(--color-bg);
+}
+
+.how-it-works-001__inner {
+  width: min(100% - 4rem, var(--container-xl));
+  margin-inline: auto;
+}
+
+.how-it-works-001__intro {
+  max-width: 760px;
+  margin-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.how-it-works-001__title {
+  margin-bottom: var(--space-4);
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+}
+
+.how-it-works-001__text {
+  max-width: var(--text-width-md);
+  color: var(--color-muted);
+}
+
+.how-it-works-001__steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap-md);
+}
+
+.how-it-works-001__step {
+  position: relative;
+  padding-top: var(--space-5);
+  border-top: 2px solid rgba(255,255,255,0.12);
+}
+
+.how-it-works-001__step span {
+  display: inline-block;
+  margin-bottom: var(--space-4);
+
+  color: var(--color-secondary);
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: var(--weight-bold);
+  line-height: 1;
+}
+
+.how-it-works-001__step h3 {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-xl);
+}
+
+.how-it-works-001__step p {
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 900px) {
+  .how-it-works-001__steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .how-it-works-001 {
+    padding-block: var(--section-padding-md);
+  }
+
+  .how-it-works-001__inner {
+    width: min(100% - 1.5rem, 100%);
+  }
+
+  .how-it-works-001__steps {
+    grid-template-columns: 1fr;
+  }
+
+  .how-it-works-001__title {
+    font-size: clamp(2.2rem, 12vw, 3.6rem);
+  }
+}

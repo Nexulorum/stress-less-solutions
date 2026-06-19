@@ -1,0 +1,86 @@
+/* PAIN POINTS 002 — Split Problem / Solution Section */
+
+.pain-points-002 {
+  padding-block: var(--section-padding-lg);
+  background: var(--color-bg);
+}
+
+.pain-points-002__inner {
+  width: min(100% - 4rem, var(--container-xl));
+  margin-inline: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap-lg);
+}
+
+.pain-points-002__problem,
+.pain-points-002__solution {
+  padding: clamp(1.75rem, 3vw, 3.5rem);
+  border-radius: var(--radius-lg);
+}
+
+.pain-points-002__problem {
+  background: rgba(255,46,85,0.06);
+  border: 1px solid rgba(255,46,85,0.18);
+}
+
+.pain-points-002__solution {
+  background: rgba(0,255,136,0.055);
+  border: 1px solid rgba(0,255,136,0.18);
+}
+
+.pain-points-002 h2 {
+  margin-bottom: var(--space-5);
+  font-size: clamp(2.2rem, 4vw, 4.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+}
+
+.pain-points-002__problem ul {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.pain-points-002__problem li {
+  position: relative;
+  padding-left: 1.75rem;
+  color: var(--color-text);
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+}
+
+.pain-points-002__problem li::before {
+  content: "×";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--color-accent);
+  font-weight: var(--weight-bold);
+}
+
+.pain-points-002__solution p {
+  max-width: var(--text-width-md);
+  margin-bottom: var(--space-5);
+  color: var(--color-muted);
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+}
+
+@media (max-width: 900px) {
+  .pain-points-002__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .pain-points-002 {
+    padding-block: var(--section-padding-md);
+  }
+
+  .pain-points-002__inner {
+    width: min(100% - 1.5rem, 100%);
+  }
+
+  .pain-points-002__solution .btn {
+    width: 100%;
+  }
+}

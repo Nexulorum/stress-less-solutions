@@ -1,0 +1,234 @@
+/* =========================================================
+   LAYOUT.CSS
+   Purpose:
+   Core layout engine for all Nexulorum builds.
+========================================================= */
+
+
+/* =====================
+   CONTAINERS
+===================== */
+
+.container {
+  width: min(100% - 2rem, var(--container-lg));
+  margin-inline: auto;
+}
+
+.container-sm {
+  width: min(100% - 2rem, var(--container-sm));
+  margin-inline: auto;
+}
+
+.container-md {
+  width: min(100% - 2rem, var(--container-md));
+  margin-inline: auto;
+}
+
+.container-xl {
+  width: min(100% - 2rem, var(--container-xl));
+  margin-inline: auto;
+}
+
+
+/* =====================
+   SECTION SPACING
+===================== */
+
+.section-sm {
+  padding-block: var(--section-padding-sm);
+}
+
+.section-md {
+  padding-block: var(--section-padding-md);
+}
+
+.section-lg {
+  padding-block: var(--section-padding-lg);
+}
+
+.section-xl {
+  padding-block: var(--section-padding-xl);
+}
+
+
+/* =====================
+   FLEX HELPERS
+===================== */
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+
+/* =====================
+   GRID SYSTEM
+===================== */
+
+.grid {
+  display: grid;
+  gap: var(--gap-lg);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--gap-lg);
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap-lg);
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap-lg);
+}
+
+
+/* =====================
+   AUTO FIT GRIDS
+===================== */
+
+.grid-auto-sm {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--gap-lg);
+}
+
+.grid-auto-md {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--gap-lg);
+}
+
+
+/* =====================
+   STACK LAYOUT
+===================== */
+
+.stack > * + * {
+  margin-top: var(--space-4);
+}
+
+.stack-lg > * + * {
+  margin-top: var(--space-6);
+}
+
+
+/* =====================
+   CLUSTER LAYOUT
+===================== */
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-sm);
+  align-items: center;
+}
+
+
+/* =====================
+   HERO LAYOUTS
+===================== */
+
+.hero {
+  min-height: var(--hero-height-md);
+
+  display: flex;
+  align-items: center;
+}
+
+.hero-full {
+  min-height: var(--hero-height-lg);
+}
+
+
+/* =====================
+   CARD LAYOUT
+===================== */
+
+.card {
+  padding: var(--card-padding);
+
+  background: var(--color-surface);
+
+  border-radius: var(--card-radius);
+
+  box-shadow: var(--card-shadow);
+}
+
+
+/* =====================
+   SPLIT LAYOUT
+===================== */
+
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--gap-xl);
+  align-items: center;
+}
+
+
+/* =====================
+   OVERFLOW HELPERS
+===================== */
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+
+/* =====================
+   POSITION HELPERS
+===================== */
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
+
+/* =====================
+   MOBILE GRID STACKING
+===================== */
+
+@media (max-width: 768px) {
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+}
